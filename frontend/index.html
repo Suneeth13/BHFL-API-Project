@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BFHL API Tester</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white p-8 rounded-3xl shadow-2xl w-full max-w-lg">
+
+    <h1 class="text-4xl font-extrabold text-center mb-6 text-indigo-700">BFHL API Tester</h1>
+
+    <!-- Line 1: n input -->
+    <label class="block mb-2 font-medium text-gray-700">Number of elements (n)</label>
+    <input id="nInput" type="number" class="w-full p-3 border rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-indigo-400" placeholder="Enter n">
+
+    <!-- Line break to push array elements to next line -->
+    <br>
+
+    <!-- Line 2: array elements input (always visible) -->
+    <label class="block mb-2 font-medium text-gray-700">Array elements (one per line)</label>
+    <textarea id="arrayInput" rows="5" class="w-full p-3 border rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-indigo-400" placeholder="Enter each element on a new line"></textarea>
+
+    <!-- Submit button -->
+    <button id="submitBtn" class="w-full bg-indigo-600 text-white p-3 rounded-lg hover:bg-indigo-700 transition-colors">Submit</button>
+
+    <!-- API Response -->
+    <div id="result" class="mt-6 bg-gray-100 p-4 rounded-lg hidden">
+      <h2 class="text-xl font-bold mb-2 text-indigo-700">API Response:</h2>
+      <pre id="response" class="whitespace-pre-wrap text-gray-800"></pre>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
